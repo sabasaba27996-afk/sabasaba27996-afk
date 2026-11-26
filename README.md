@@ -35,7 +35,6 @@ Git · GitHub · VS Code
 Project| Description
 "AI Resume Analyzer" (https://github.com/sabasaba27996-afk/ai-resume-analyzer)| An AI-powered project focused on resume analysis and improvement.
 "Portfolio Website" (https://github.com/sabasaba27996-afk/portfolio-Saba-Farheen)| My personal portfolio showcasing my skills, projects, and achievements.
-"Fitness Tracker" (https://github.com/sabasaba27996-afk/fitness-tracker)| A project focused on tracking fitness-related activities.
 
 ---
 
